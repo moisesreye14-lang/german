@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f1a;
+}
+
+/* Fondo */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Contenedor */
+.container {
+    display: flex;
+    width: 850px;
+    height: 500px;
+    margin: 5% auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+}
+
+/* IZQUIERDA */
+.left {
+    flex: 1;
+    position: relative;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    /* 👇 PON TU IMAGEN AQUÍ */
+    background: url("astrophotography.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.left {
+    transition: 0.4s;
+}
+
+.left:hover {
+    transform: scale(1.02);
+}
+
+/* 🔥 capa oscura encima (efecto pro) */
+.left::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(106,90,205,0.6),
+        rgba(30,30,63,0.9)
+    );
+}
+
+/* 🔥 asegura que el texto esté encima */
+.left h1,
+.left p {
+    position: relative;
+    z-index: 2;
+}
+/* DERECHA */
+.right {
+    flex: 1;
+    padding: 40px;
+    color: white;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* fila nombre/apellido */
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row input {
+    flex: 1;
+}
+
+/* botón */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7b68ee, #9370db);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* checkbox */
+.check {
+    font-size: 14px;
+}
+
+/* ===== TEXTO PRO IZQUIERDA ===== */
+
+/* TITULO */
+.left h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+
+    /* glow */
+    text-shadow: 0 0 10px #7b68ee, 0 0 20px #7b68ee;
+}
+
+/* TEXTO */
+.left p {
+    font-size: 18px;
+    opacity: 0.8;
+    line-height: 1.4;
+}
+
+/* ANIMACIÓN */
+.left h1,
+.left p {
+    animation: fadeUp 1s ease;
+}
+
+/* KEYFRAME */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* transición suave del texto */
+#frase {
+    transition: opacity 0.5s ease;
+}

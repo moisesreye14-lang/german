@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Login Pro 3.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="container">
+
+    <!-- IZQUIERDA -->
+    <div class="left">
+        <h1>IMU</h1>
+        <p id="frase">Capturando Momentos</p>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right">
+        <h2 id="titulo">Crear cuenta</h2>
+
+        <!-- Nombre + Apellido -->
+        <div class="row" id="nombreGrupo">
+            <input type="text" id="nombre" placeholder="Nombre">
+            <input type="text" id="apellido" placeholder="Apellido">
+        </div>
+
+        <!-- Email -->
+        <input type="email" id="email" placeholder="Email">
+
+        <!-- Password -->
+        <input type="password" id="password" placeholder="Contraseña">
+
+        <!-- Checkbox -->
+        <label class="check" id="checkGrupo">
+            <input type="checkbox" id="terminos"> Acepto términos
+        </label>
+
+        <!-- Botón -->
+        <button id="btnPrincipal" onclick="accion()">Crear cuenta</button>
+
+        <p id="mensaje"></p>
+
+        <!-- Cambiar modo -->
+        <p style="margin-top:15px;">
+            <span id="textoModo">¿Ya tienes cuenta?</span>
+            <a href="#" onclick="cambiarModo()" id="linkModo">Inicia sesión</a>
+        </p>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
